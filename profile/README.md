@@ -7,16 +7,18 @@ AI agents can do real work on the system through typed, auditable actions,
 always confined, previewed and confirmed by a person. When security and AI pull
 apart, security sets the limits.
 
-Basalt OS is pre-alpha. Nothing is released as stable yet, and there is nothing
-to download: today you can build the installer from the source and try it in a
-virtual machine.
+Basalt OS is pre-alpha. Nothing is released as stable yet. The first alpha
+image, 44.0-alpha.1 of {{RELEASE_DATE}}, is a live desktop you can try without
+installing and install from, for virtual machines and spare computers: back up
+first. Download it and verify its signed checksums at
+[basalt-os.org/download](https://basalt-os.org/download/).
 
 Working in the source today: SELinux enforcing on every install, LUKS2 disk
 encryption unlocked by the TPM2, a snapshot before and after every package
 change with rollback, Secure Boot, signed packages from
 [obpkg.org](https://obpkg.org), a confined local assistant that applies nothing
 without your confirmation, and a desktop shell prototype. In development: a
-desktop edition with voice, approvals from a paired phone, and a live ISO.
+desktop edition with voice, and approvals from a paired phone.
 
 | Repository | What |
 |---|---|
