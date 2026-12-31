@@ -8,7 +8,7 @@ always confined, previewed and confirmed by a person. When security and AI pull
 apart, security sets the limits.
 
 Basalt OS is pre-alpha. Nothing is released as stable yet. The first alpha
-image, 44.0-alpha.1 of {{RELEASE_DATE}}, is a live desktop you can try without
+image, 44.0-alpha.1 of 2026-12-31, is a live desktop you can try without
 installing and install from, for virtual machines and spare computers: back up
 first. Download it and verify its signed checksums at
 [basalt-os.org/download](https://basalt-os.org/download/).
